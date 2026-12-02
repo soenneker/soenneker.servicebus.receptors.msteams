@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Flywheel.Core" Version="11.0.641" />
-        <PackageReference Include="Soenneker.MsTeams.Sender" Version="11.0.1144" />
+        <PackageReference Include="Soenneker.MsTeams.Sender" Version="11.0.1145" />
         <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2132" />
     </ItemGroup>
 </Project>
